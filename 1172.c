@@ -21,6 +21,8 @@ int main(){
         printf("X[%d] = %d\n", i, *(v+i));
     }
 
+    free(v);
+    
     return 0;
 }
 
