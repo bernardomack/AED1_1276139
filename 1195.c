@@ -1,12 +1,12 @@
 /* --------------------------------------------------------------------------
-Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
 Nome        : Bernardo Cavalleiro de Macedo Mack
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1195
 Data        : 08/12/2026
-Objetivo    : inserir
-Dificuldade : <<<Qual foi o principal desafio neste problema?>>>
-Uso de IA   : <<<Se usou, descreva brevemente o uso de IA na solução>>>
+Objetivo    : Construir uma árvore binária de busca e realizar seus diferentes percursos.
+Dificuldade : Implementar a inserção de nós e os percursos em pré-ordem, em ordem e pós-ordem.
+Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
