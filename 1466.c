@@ -4,8 +4,8 @@ Nome        : Bernardo Cavalleiro de Macedo Mack
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1466
 Data        : 08/12/2026
-Objetivo    : Construir uma árvore binária e imprimir seus elementos na ordem de percurso por nível.
-Dificuldade : Implementar o percurso em largura utilizando uma fila para controlar os nós.
+Objetivo    : Realizar o percurso em largura de uma árvore binária e apresentar seus elementos por nível.
+Dificuldade : Organizar os nós em uma fila e garantir a ordem correta de processamento.
 Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
 -------------------------------------------------------------------------- */
 #include <stdio.h>
