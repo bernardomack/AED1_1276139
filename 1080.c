@@ -4,8 +4,8 @@ Nome        : Bernardo Cavalleiro de Macedo Mack
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1080
 Data        : 08/12/2026
-Objetivo    : Encontrar o maior valor de uma sequência utilizando alocação dinâmica de memória.
-Dificuldade : Realizar a alocação, manipulação e liberação correta de um vetor dinâmico.
+Objetivo    : Encontrar o maior valor de uma sequência de números e informar sua posição.
+Dificuldade : Identificar o maior elemento e armazenar corretamente seu índice.
 Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
 -------------------------------------------------------------------------- */
 
