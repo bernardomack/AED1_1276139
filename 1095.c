@@ -1,12 +1,12 @@
 /* --------------------------------------------------------------------------
-Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
 Nome        : Bernardo Cavalleiro de Macedo Mack
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1095
 Data        : 08/12/2026
-Objetivo    : inserir
-Dificuldade : <<<Qual foi o principal desafio neste problema?>>>
-Uso de IA   : <<<Se usou, descreva brevemente o uso de IA na solução>>>
+Objetivo    : Apresentar uma sequência de valores para as variáveis I e J, seguindo os incrementos e decrementos estabelecidos.
+Dificuldade : Controlar corretamente as condições de repetição e a atualização simultânea das variáveis.
+Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
