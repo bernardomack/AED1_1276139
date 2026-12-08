@@ -1,12 +1,12 @@
 /* --------------------------------------------------------------------------
-Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
 Nome        : Bernardo Cavalleiro de Macedo Mack
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1256
 Data        : 08/12/2026
-Objetivo    : inserir
-Dificuldade : <<<Qual foi o principal desafio neste problema?>>>
-Uso de IA   : <<<Se usou, descreva brevemente o uso de IA na solução>>>
+Objetivo    : Implementar uma tabela hash para distribuir valores em posições utilizando listas encadeadas.
+Dificuldade : Calcular as posições por meio da função hash e tratar corretamente as colisões.
+Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
 -------------------------------------------------------------------------- */
 #include <stdio.h>
 
