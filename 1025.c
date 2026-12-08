@@ -1,12 +1,12 @@
 /* --------------------------------------------------------------------------
-Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
 Nome        : Bernardo Cavalleiro de Macedo Mack
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1025
 Data        : 08/12/2026
-Objetivo    : inserir
-Dificuldade : <<<Qual foi o principal desafio neste problema?>>>
-Uso de IA   : <<<Se usou, descreva brevemente o uso de IA na solução>>>
+Objetivo    : Localizar elementos em uma sequência ordenada e informar a primeira posição de ocorrência.
+Dificuldade : Implementar a busca binária considerando elementos repetidos e suas primeiras ocorrências.
+Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
 -------------------------------------------------------------------------- */
 #include <stdlib.h>
 #include <stdio.h>
