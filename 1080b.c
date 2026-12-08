@@ -7,7 +7,7 @@ Data        : 08/12/2026
 Objetivo    : Encontrar o maior valor de uma sequência utilizando alocação dinâmica de memória.
 Dificuldade : Realizar a alocação, manipulação e liberação correta de um vetor dinâmico.
 Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
--------------------------------------------------------------------------- *
+-------------------------------------------------------------------------- */
 
 #include <stdio.h>
 #include <stdlib.h>
