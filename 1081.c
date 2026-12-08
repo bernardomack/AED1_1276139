@@ -1,12 +1,12 @@
 /* --------------------------------------------------------------------------
-Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
 Nome        : Bernardo Cavalleiro de Macedo Mack
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1081
 Data        : 08/12/2026
-Objetivo    : inserir
-Dificuldade : <<<Qual foi o principal desafio neste problema?>>>
-Uso de IA   : <<<Se usou, descreva brevemente o uso de IA na solução>>>
+Objetivo    : Realizar uma busca em profundidade em um grafo e apresentar sua hierarquia de exploração.
+Dificuldade : Controlar a recursão, os vértices visitados e a profundidade de cada exploração.
+Uso de IA   : Utilizada pontualmente como apoio para esclarecimento de conceitos.
 -------------------------------------------------------------------------- */
 #include <stdio.h>
 
